@@ -1,0 +1,97 @@
+# ────────────────
+#  Python genel
+# ────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+develop-eggs/
+dist/
+pip-wheel-metadata/
+*.manifest
+*.spec
+.installed.cfg
+MANIFEST
+
+# ────────────────
+#  Ortamlar ve bağımlılıklar
+# ────────────────
+.env
+.env.*
+venv/
+ENV/
+env/
+.venv/
+.venv*/
+.idea/
+.vscode/
+.pytest_cache/
+.mypy_cache/
+.cache/
+coverage/
+htmlcov/
+.tox/
+.nox/
+__pypackages__/
+site/
+local_settings.py
+
+# ────────────────
+#  Alembic / DB / Logs
+# ────────────────
+alembic/versions/*.pyc
+alembic/versions/__pycache__/
+alembic/versions/*.py~
+*.db
+*.sqlite3
+*.log
+*.pid
+*.jsonl
+
+# ────────────────
+#  Test ve debug
+# ────────────────
+.coverage
+*.cover
+coverage.xml
+nosetests.xml
+test-results/
+*.pytest_cache
+pytestdebug.log
+debug.log
+*.tmp
+tmp/
+logs/
+
+# ────────────────
+#  Frontend / static build (opsiyonel)
+# ────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+static/js/*.map
+static/css/*.map
+
+# ────────────────
+#  OS / IDE / Editör
+# ────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ────────────────
+#  Docker / Compose (opsiyonel)
+# ────────────────
+*.pid
+docker-compose.override.yml
+*.bak

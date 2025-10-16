@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chat Sayfası</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <script defer src="/static/js/chat.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Hoşgeldin, <span id="greet-user"></span></h2>
+      <button class="btn full" onclick="startNewSession()">Yeni Chat Başlat</button>
+
+      <h3>Geçmiş Oturumlar</h3>
+      <ul id="session-list" class="session-list"></ul>
+    </aside>
+
+    <!-- Chat Area -->
+    <main class="chat-content">
+      <div id="chat-messages" class="chat-messages"></div>
+
+      <div class="chat-input-area">
+        <input type="text" id="message" placeholder="Mesaj yaz" class="input" />
+        <button class="btn" onclick="sendMessage()">Gönder</button>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
